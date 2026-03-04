@@ -1,0 +1,2 @@
+# wsttest
+test for wst
